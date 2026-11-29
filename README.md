@@ -37,22 +37,22 @@ Total: **17,112** lines of code across **115** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,606 · **Forks**: 726 · **Open issues**: 177 · **Contributors**: 531
+- **Stars**: 7,606 · **Forks**: 727 · **Open issues**: 178 · **Contributors**: 531
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 371 · **Open PRs**: 75 · **Closed issues**: 75 · **Open issues**: 102 · **Commits**: 447
+- **Releases**: 31 · **Merged PRs**: 371 · **Open PRs**: 77 · **Closed issues**: 75 · **Open issues**: 103 · **Commits**: 447
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 7 | 1 | 1 | 1 | 11 |
-| last60d | 2026-09-29 | 0 | 7 | 5 | 1 | 1 | 11 |
-| 90d | 2026-08-30 | 0 | 7 | 12 | 1 | 3 | 11 |
-| last180d | 2026-06-01 | 0 | 8 | 18 | 1 | 4 | 12 |
-| 360d | 2025-12-03 | 3 | 24 | 42 | 1 | 10 | 26 |
-| last720d | 2024-12-08 | 31 | 371 | 75 | 75 | 102 | 447 |
+| 30d | 2026-10-30 | 0 | 7 | 3 | 1 | 2 | 11 |
+| last60d | 2026-09-30 | 0 | 7 | 7 | 1 | 2 | 11 |
+| 90d | 2026-08-31 | 0 | 7 | 14 | 1 | 4 | 11 |
+| last180d | 2026-06-02 | 0 | 8 | 20 | 1 | 5 | 12 |
+| 360d | 2025-12-04 | 3 | 24 | 44 | 1 | 10 | 26 |
+| last720d | 2024-12-09 | 31 | 371 | 77 | 75 | 103 | 447 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for kubectl-ai lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:48:47Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:25:59Z._
