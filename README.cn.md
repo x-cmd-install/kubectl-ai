@@ -32,27 +32,27 @@ x install kubectl-ai
 ## 发布
 
 - **最新版本**: `v0.0.31` (2026-03-27)
-- **最近提交**: 2026-11-27
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 7,607 · **Fork**: 730 · **开放 issue**: 178 · **贡献者**: 533
+- **Star**: 7,608 · **Fork**: 731 · **开放 issue**: 178 · **贡献者**: 533
 
 ## 累计统计
 
-- **发布数**: 31 · **已合并 PR**: 371 · **开放 PR**: 79 · **已关闭 issue**: 75 · **开放 issue**: 103 · **提交数**: 447
+- **发布数**: 31 · **已合并 PR**: 372 · **开放 PR**: 80 · **已关闭 issue**: 75 · **开放 issue**: 103 · **提交数**: 448
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 7 | 5 | 1 | 2 | 11 |
-| last60d | 2026-10-02 | 0 | 7 | 9 | 1 | 2 | 11 |
-| 90d | 2026-09-02 | 0 | 7 | 14 | 1 | 4 | 11 |
-| last180d | 2026-06-04 | 0 | 7 | 22 | 1 | 5 | 12 |
-| 360d | 2025-12-06 | 3 | 24 | 46 | 1 | 10 | 24 |
-| last720d | 2024-12-11 | 31 | 371 | 79 | 75 | 103 | 447 |
+| 30d | 2026-11-02 | 0 | 8 | 6 | 1 | 2 | 12 |
+| last60d | 2026-10-03 | 0 | 8 | 10 | 1 | 2 | 12 |
+| 90d | 2026-09-03 | 0 | 8 | 15 | 1 | 4 | 12 |
+| last180d | 2026-06-05 | 0 | 8 | 23 | 1 | 5 | 13 |
+| 360d | 2025-12-07 | 3 | 25 | 47 | 1 | 9 | 25 |
+| last720d | 2024-12-12 | 31 | 372 | 80 | 75 | 103 | 448 |
 
 ## Release 资产
 
@@ -68,15 +68,6 @@ x install kubectl-ai
 | [kubectl-ai_Windows_i386.zip](https://github.com/GoogleCloudPlatform/kubectl-ai/releases/download/v0.0.31/kubectl-ai_Windows_i386.zip) | 20.5 MiB | `native/win/x64` |
 | [kubectl-ai_Windows_x86_64.zip](https://github.com/GoogleCloudPlatform/kubectl-ai/releases/download/v0.0.31/kubectl-ai_Windows_x86_64.zip) | 21.9 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kubectl-ai) 上共有 **8** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.0.31` | ✅ latest |
-| Nix unstable | `0.0.26` | ⚠️ outdated |
-
 ## 改进这些数据
 
 kubectl-ai 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubectl-ai` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +77,4 @@ kubectl-ai 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:33:49Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:19:00Z._
