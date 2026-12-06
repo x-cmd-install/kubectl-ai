@@ -14,11 +14,11 @@ x install kubectl-ai
 
 ## Code insight
 
-Total: **17,421** lines of code across **117** files in the top 5 languages.
+Total: **19,085** lines of code across **125** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 15,768 | 2,839 | 2,947 | 76 |
+| Go | 17,431 | 2,978 | 3,146 | 84 |
 | Yaml | 769 | 9 | 38 | 20 |
 | Bash | 410 | 80 | 102 | 8 |
 | Sh | 284 | 157 | 88 | 12 |
@@ -32,27 +32,27 @@ Total: **17,421** lines of code across **117** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.31` (2026-03-27)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 7,610 · **Forks**: 732 · **Open issues**: 183 · **Contributors**: 55
+- **Stars**: 7,609 · **Forks**: 732 · **Open issues**: 193 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 375 · **Open PRs**: 79 · **Closed issues**: 78 · **Open issues**: 105 · **Commits**: 453
+- **Releases**: 31 · **Merged PRs**: 385 · **Open PRs**: 83 · **Closed issues**: 88 · **Open issues**: 105 · **Commits**: 473
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-15 | 31 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 31 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for kubectl-ai lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:39:21Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:28:58Z._
