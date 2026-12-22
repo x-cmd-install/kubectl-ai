@@ -58,6 +58,17 @@
     - nix@pilz.foo
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kubectl-ai
+  visiblename: kubectl-ai
+  version: 0.0.26
+  origversion: null
+  status: outdated
+  summary: AI powered Kubernetes Assistant
+  maintainers:
+    - nix@pilz.foo
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kubectl-ai
   visiblename: kubectl-ai
