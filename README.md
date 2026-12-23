@@ -37,7 +37,7 @@ Total: **19,085** lines of code across **125** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,618 · **Forks**: 736 · **Open issues**: 194 · **Contributors**: 56
+- **Stars**: 7,622 · **Forks**: 735 · **Open issues**: 194 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **19,085** lines of code across **125** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 31 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 31 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -68,15 +68,6 @@ Total: **19,085** lines of code across **125** files in the top 5 languages.
 | [kubectl-ai_Windows_i386.zip](https://github.com/GoogleCloudPlatform/kubectl-ai/releases/download/v0.0.31/kubectl-ai_Windows_i386.zip) | 20.5 MiB | `native/win/x64` |
 | [kubectl-ai_Windows_x86_64.zip](https://github.com/GoogleCloudPlatform/kubectl-ai/releases/download/v0.0.31/kubectl-ai_Windows_x86_64.zip) | 21.9 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/kubectl-ai). **4** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.0.31` | ✅ latest |
-| Nix unstable | `0.0.26` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kubectl-ai lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubectl-ai` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +77,4 @@ Install metadata for kubectl-ai lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:39:53Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:59:28Z._
