@@ -93,3 +93,27 @@
     - APL
   categories:
     - extra/tool
+- repo: vaur
+  srcname: kubectl-ai
+  binname: kubectl-ai
+  visiblename: kubectl-ai
+  version: 0.0.31
+  origversion: 0.0.31-2
+  status: newest
+  summary: AI powered Kubernetes Assistant
+  maintainers:
+    - drgrove@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: kubectl-ai-bin
+  binname: kubectl-ai-bin
+  visiblename: kubectl-ai-bin
+  version: 0.0.31
+  origversion: 0.0.31-1
+  status: newest
+  summary: AI powered Kubernetes Assistant
+  maintainers:
+    - cwrau@aur
+  licenses:
+    - Apache-2.0
